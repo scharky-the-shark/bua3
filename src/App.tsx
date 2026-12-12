@@ -126,7 +126,7 @@ function Arena() {
       </section>
 
       <section className="prize-grid" aria-label="Preisgelder der Turnierphase">
-        {[{ place: "1. Platz · Turnierphase", amount: "60,00 € + Matcherino Pin", tone: "gold" }, { place: "2. Platz · Turnierphase", amount: "45,00 €", tone: "silver" }, { place: "3. Platz · Turnierphase", amount: "30,00 €", tone: "bronze" }].map(item => (
+        {[{ place: "1. Platz Turnierphase", amount: "60,00 € + Matcherino Pin", tone: "gold" }, { place: "2. Platz Turnierphase", amount: "45,00 €", tone: "silver" }, { place: "3. Platz Turnierphase", amount: "30,00 €", tone: "bronze" }].map(item => (
           <div className={`prize-card ${item.tone}`} key={item.place}>
             <div><span>{item.place}</span><strong>{item.amount}</strong></div><Trophy size={24} />
           </div>
