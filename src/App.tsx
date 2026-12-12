@@ -115,7 +115,7 @@ function Arena() {
         <div className="hero-copy">
           <h1 className="hero-title"><span>Die Arena</span><span className="hero-title-accent">ruft</span></h1>
           <div className="prize-pool-total">Gesamtpreispool: 200 €</div>
-          <div className="hero-countdown">Start in {countdown}</div>
+          <div className="hero-countdown">Start am 24.01.2027</div>
           <div className="hero-links">
             <a href="https://www.twitch.tv/fruchtmixer" target="_blank" rel="noreferrer"><Video size={17} /> Fruchtmixer</a>
             <a href="https://www.twitch.tv/nonoball_myd" target="_blank" rel="noreferrer"><Video size={17} /> nonoball_myd</a>
@@ -126,7 +126,7 @@ function Arena() {
       </section>
 
       <section className="prize-grid" aria-label="Preisgelder der Turnierphase">
-        {[{ place: "1. Platz · Turnierphase", amount: "60,00 €", tone: "gold" }, { place: "2. Platz · Turnierphase", amount: "45,00 €", tone: "silver" }, { place: "3. Platz · Turnierphase", amount: "30,00 €", tone: "bronze" }].map(item => (
+        {[{ place: "1. Platz · Turnierphase", amount: "60,00 € + Matcherino Pin", tone: "gold" }, { place: "2. Platz · Turnierphase", amount: "45,00 €", tone: "silver" }, { place: "3. Platz · Turnierphase", amount: "30,00 €", tone: "bronze" }].map(item => (
           <div className={`prize-card ${item.tone}`} key={item.place}>
             <div><span>{item.place}</span><strong>{item.amount}</strong></div><Trophy size={24} />
           </div>
@@ -155,8 +155,8 @@ function Arena() {
       </section>
       <section className="arena-info-grid" aria-label="Turnierinformationen">
         <article className="arena-info-card">
-          <div className="arena-info-heading"><RefreshCw size={23} /><h3>Nächster Start</h3></div>
-          <strong>in {countdown}</strong>
+          <div className="arena-info-heading"><RefreshCw size={23} /><h3>Starta am</h3></div>
+          <strong>24.01.2027</strong>
         </article>
         <article className="arena-info-card">
           <div className="arena-info-heading"><Handshake size={23} /><h3>Danke für's</h3></div>
