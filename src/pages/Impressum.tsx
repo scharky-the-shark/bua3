@@ -13,7 +13,7 @@ export default function Impressum() {
       <div className="legal-content">
         <section>
           <h3>Kontakt</h3>
-          <p>E-Mail: <a href="mailto:contact@bua3.de">contact@bua3.de</a></p>
+          <p>E-Mail: <a href="mailto:contact@bua3.de">contact@bua3.de</a> oder <a href="mailto:bua3@misfitzstatz.com">bua3@misfitzstatz.com</a></p>
           <p>Administrator: Lennart Wißkirchen</p>
         </section>
 
@@ -27,6 +27,7 @@ export default function Impressum() {
         </section>
         <section>
           <h3>Fenris ist nicht verantwortlich für die Inhalte von BUA 3</h3>
+          <h3>BUA 3 und MisfitzStatz werden von Scharky betrieben, Daten werden mit MisfitzStatz geteilt sofern für BUA 3 relevant.</h3>
         </section>
       </div>
     </main>
