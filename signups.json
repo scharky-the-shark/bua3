@@ -1,0 +1,47 @@
+{
+  "users": {
+    "1280882903567568922": {
+      "signedUp": false,
+      "banned": false,
+      "team": 1,
+      "name": "scharky_the_shark_official",
+      "avatar": "https://cdn.discordapp.com/avatars/1280882903567568922/dff228a416f1f387b6d8ccd765d1cb98.webp?size=128",
+      "playerTag": "#LJ082JLGP",
+      "verified": true,
+      "verifyStart": 1773430655053,
+      "lose": 1,
+      "win": 2,
+      "starplayerWin": 0,
+      "starplayerLose": 2
+    },
+    "856944185298649109": {
+      "signedUp": false,
+      "banned": false,
+      "team": 1,
+      "name": "hyperhelius",
+      "avatar": "https://cdn.discordapp.com/avatars/856944185298649109/b559e4bbd8c2692122ef4cfc72d6ffc4.webp?size=128",
+      "playerTag": "#229C89CG0",
+      "verified": true,
+      "verifyStart": 1774024819282,
+      "lose": 0,
+      "win": 6
+    ,
+      "starplayerWin": 0,
+      "starplayerLose": 0
+    },
+    "556816107282104320": {
+      "signedUp": true,
+      "banned": false,
+      "team": 2,
+      "name": "rulolo21",
+      "avatar": "https://cdn.discordapp.com/avatars/556816107282104320/720795cd862280ae73ef17470f597d8f.webp?size=128",
+      "playerTag": "#8YGR2VRC",
+      "verified": true,
+      "verifyStart": 1774028906441,
+      "lose": 0,
+      "win": 2,
+      "starplayerWin": 1,
+      "starplayerLose": 0
+    }
+  }
+}
